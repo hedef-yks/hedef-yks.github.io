@@ -1,0 +1,18 @@
+{
+  "name": "Hedef Sınıfı",
+  "short_name": "Hedef Sınıfı",
+  "description": "YKS ve okul notu takibi",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12355b",
+  "theme_color": "#12355b",
+  "icons": [
+    { "src": "icons/ikon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/ikon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/ikon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
